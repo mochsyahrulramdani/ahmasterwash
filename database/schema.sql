@@ -1,6 +1,6 @@
 CREATE DATABASE IF NOT EXISTS ah_master_wash
 CHARACTER SET utf8mb4
-COLLATE utf8mb_unicode_ci;
+COLLATE utf8mb4_unicode_ci;
 
 USE ah_master_wash;
 
