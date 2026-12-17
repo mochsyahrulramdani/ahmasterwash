@@ -18,4 +18,10 @@ CREATE TABLE IF NOT EXISTS kasir(
 CREATE TABLE IF NOT EXISTS pelanggan (
     id_pelanggan INT AUTO_INCREMENT PRIMARY KEY,
     nama_pelanggan VARCHAR(80) NOT NULL
-) 
+) ENGINE=InnoDB;
+
+-- 3. Tabel Layanan --
+
+CREATE TABLE IF NOT EXISTS menu(
+    id_menu INT AUTO_INCREMENTA
+)
