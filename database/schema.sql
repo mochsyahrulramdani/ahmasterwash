@@ -31,7 +31,7 @@ CREATE TABLE IF NOT EXISTS menu(
         'Makanan'
     ) NOT NULL
 
-    harga INT NOT NULL
+    harga INT NOT NULL, 
         CHECK (harga BETWEEN 1 AND 1000000),
 
     status ENUM(
