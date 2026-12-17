@@ -7,18 +7,16 @@ class Pelanggan
     // Atribut private
     private string $nama;
 
-    // ==================================================
+    
     // 1. CONSTRUCTOR
-    // ==================================================
 
     public function __construct(string $nama)
     {
         $this->setNama($nama);
     }
 
-    // ==================================================
+    
     // 2. SETTER NAMA PELANGGAN
-    // ==================================================
 
     public function setNama(string $nama): void
     {
@@ -36,18 +34,16 @@ class Pelanggan
         $this->nama = $nama;
     }
 
-    // ==================================================
+   
     // 3. GETTER NAMA PELANGGAN
-    // ==================================================
 
     public function getNama(): string
     {
         return $this->nama;
     }
 
-    // ==================================================
+    
     // 4. MENYIMPAN DATA PELANGGAN
-    // ==================================================
 
     public function simpan(PDO $db): int
     {
