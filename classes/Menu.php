@@ -14,9 +14,8 @@ class Menu
     private int $harga;
     private string $status;
 
-    // ==================================================
+    
     // 1. CONSTRUCTOR
-    // ==================================================
 
     public function __construct(
         private PDO $db,
@@ -31,9 +30,8 @@ class Menu
         $this->setStatus($status);
     }
 
-    // ==================================================
+    
     // 2. SETTER NAMA MENU
-    // ==================================================
 
     public function setNama(string $nama): void
     {
@@ -51,9 +49,8 @@ class Menu
         $this->nama = $nama;
     }
 
-    // ==================================================
+    
     // 3. SETTER KATEGORI
-    // ==================================================
 
     public function setKategori(string $kategori): void
     {
@@ -72,9 +69,8 @@ class Menu
         $this->kategori = $kategori;
     }
 
-    // ==================================================
+    
     // 4. SETTER HARGA
-    // ==================================================
 
     public function setHarga(int $harga): void
     {
@@ -87,9 +83,8 @@ class Menu
         $this->harga = $harga;
     }
 
-    // ==================================================
+    
     // 5. SETTER STATUS MENU
-    // ==================================================
 
     public function setStatus(string $status): void
     {
@@ -108,45 +103,40 @@ class Menu
         $this->status = $status;
     }
 
-    // ==================================================
+    
     // 6. GETTER NAMA MENU
-    // ==================================================
 
     public function getNama(): string
     {
         return $this->nama;
     }
 
-    // ==================================================
+    
     // 7. GETTER KATEGORI
-    // ==================================================
 
     public function getKategori(): string
     {
         return $this->kategori;
     }
 
-    // ==================================================
+    
     // 8. GETTER HARGA
-    // ==================================================
 
     public function getHarga(): int
     {
         return $this->harga;
     }
 
-    // ==================================================
+    
     // 9. GETTER STATUS
-    // ==================================================
 
     public function getStatus(): string
     {
         return $this->status;
     }
 
-    // ==================================================
+    
     // 10. VALIDASI ID MENU
-    // ==================================================
 
     private function validasiId(int $id): void
     {
@@ -157,9 +147,8 @@ class Menu
         }
     }
 
-    // ==================================================
+    
     // 11. MENGUMPULKAN NILAI ATRIBUT
-    // ==================================================
 
     private function nilai(): array
     {
@@ -171,9 +160,8 @@ class Menu
         ];
     }
 
-    // ==================================================
+    
     // 12. CREATE - MENAMBAHKAN DATA MENU
-    // ==================================================
 
     public function tambah(): int
     {
@@ -188,9 +176,8 @@ class Menu
         return (int) $this->db->lastInsertId();
     }
 
-    // ==================================================
+    
     // 13. READ - MENAMPILKAN SELURUH DATA MENU
-    // ==================================================
 
     public function semua(): array
     {
@@ -203,9 +190,8 @@ class Menu
         return $q->fetchAll(PDO::FETCH_ASSOC);
     }
 
-    // ==================================================
+    
     // 14. READ - MENCARI MENU BERDASARKAN ID
-    // ==================================================
 
     public function cari(int $id): ?array
     {
@@ -224,9 +210,8 @@ class Menu
         return $baris === false ? null : $baris;
     }
 
-    // ==================================================
+   
     // 15. UPDATE - MENGUBAH DATA MENU
-    // ==================================================
 
     public function ubah(int $id): bool
     {
@@ -250,9 +235,8 @@ class Menu
             || $this->cari($id) !== null;
     }
 
-    // ==================================================
+    
     // 16. DELETE - MENGHAPUS DATA MENU
-    // ==================================================
 
     public function hapus(int $id): bool
     {
@@ -268,9 +252,8 @@ class Menu
         return $q->rowCount() === 1;
     }
 
-    // ==================================================
+    
     // 17. OVERLOADING DINAMIS
-    // ==================================================
 
     public function __call(
         string $nama,
