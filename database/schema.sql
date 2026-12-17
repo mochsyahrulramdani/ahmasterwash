@@ -32,7 +32,7 @@ CREATE TABLE IF NOT EXISTS menu(
     ) NOT NULL
 
     harga INT NOT NULL
-        CHECK (harga BETWEEN 1 AND 10000000),
+        CHECK (harga BETWEEN 1 AND 1000000),
 
     status ENUM(
         'Tersedia',
